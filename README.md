@@ -1,5 +1,7 @@
 # Apk4Tag (APK Android)
 
+![Capture d'écran de l'application](<apk4tag.png>)
+
 Application .NET MAUI (.NET 10) pour ouvrir, visualiser et mesurer des fichiers techniques (CAO, images, PDF, Excel).
 
 ## Fonctionnalités
